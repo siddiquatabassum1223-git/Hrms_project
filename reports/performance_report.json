@@ -1,0 +1,20 @@
+{
+  "dashboard_api": {
+    "response_time_ms": 18.31,
+    "query_count": 3,
+    "peak_memory_kb": 30.8,
+    "status_code": 200
+  },
+  "employee_list_api": {
+    "response_time_ms": 129.11,
+    "query_count": 54,
+    "peak_memory_kb": 245.19,
+    "status_code": 200
+  },
+  "search_api": {
+    "response_time_ms": 105.58,
+    "query_count": 54,
+    "peak_memory_kb": 247.54,
+    "status_code": 200
+  }
+}

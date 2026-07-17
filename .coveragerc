@@ -1,0 +1,21 @@
+[run]
+source = employees
+branch = True
+omit =
+    */migrations/*
+    */tests/*
+    */management/commands/generate_fixtures.py
+    manage.py
+    company_portal/*
+
+[report]
+precision = 2
+show_missing = True
+fail_under = 85
+exclude_lines =
+    pragma: no cover
+    def __str__
+    raise NotImplementedError
+
+[html]
+directory = reports/coverage/htmlcov

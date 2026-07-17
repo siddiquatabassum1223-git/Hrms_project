@@ -1,0 +1,1802 @@
+[
+  {
+    "model": "employees.employee",
+    "pk": 1,
+    "fields": {
+      "employee_id": "EMP00001",
+      "user": 1,
+      "first_name": "Neha",
+      "last_name": "Singh",
+      "email": "neha.singh1@company.com",
+      "department": 1,
+      "role": "EMPLOYEE",
+      "salary": "114167.13",
+      "joining_date": "2025-09-02",
+      "is_active": true,
+      "created_at": "2023-01-01T09:00:00Z",
+      "updated_at": "2023-01-01T09:00:00Z"
+    }
+  },
+  {
+    "model": "employees.employee",
+    "pk": 2,
+    "fields": {
+      "employee_id": "EMP00002",
+      "user": 2,
+      "first_name": "Lucas",
+      "last_name": "Patel",
+      "email": "lucas.patel2@company.com",
+      "department": 2,
+      "role": "EMPLOYEE",
+      "salary": "31718.57",
+      "joining_date": "2024-02-01",
+      "is_active": true,
+      "created_at": "2023-01-01T09:00:00Z",
+      "updated_at": "2023-01-01T09:00:00Z"
+    }
+  },
+  {
+    "model": "employees.employee",
+    "pk": 3,
+    "fields": {
+      "employee_id": "EMP00003",
+      "user": 3,
+      "first_name": "Arjun",
+      "last_name": "Iyer",
+      "email": "arjun.iyer3@company.com",
+      "department": 3,
+      "role": "EMPLOYEE",
+      "salary": "87126.57",
+      "joining_date": "2025-02-23",
+      "is_active": true,
+      "created_at": "2023-01-01T09:00:00Z",
+      "updated_at": "2023-01-01T09:00:00Z"
+    }
+  },
+  {
+    "model": "employees.employee",
+    "pk": 4,
+    "fields": {
+      "employee_id": "EMP00004",
+      "user": 4,
+      "first_name": "Vivaan",
+      "last_name": "Johnson",
+      "email": "vivaan.johnson4@company.com",
+      "department": 4,
+      "role": "MANAGER",
+      "salary": "111774.29",
+      "joining_date": "2025-05-03",
+      "is_active": true,
+      "created_at": "2023-01-01T09:00:00Z",
+      "updated_at": "2023-01-01T09:00:00Z"
+    }
+  },
+  {
+    "model": "employees.employee",
+    "pk": 5,
+    "fields": {
+      "employee_id": "EMP00005",
+      "user": 5,
+      "first_name": "Lucas",
+      "last_name": "Chatterjee",
+      "email": "lucas.chatterjee5@company.com",
+      "department": 5,
+      "role": "EMPLOYEE",
+      "salary": "80557.46",
+      "joining_date": "2025-03-20",
+      "is_active": true,
+      "created_at": "2023-01-01T09:00:00Z",
+      "updated_at": "2023-01-01T09:00:00Z"
+    }
+  },
+  {
+    "model": "employees.employee",
+    "pk": 6,
+    "fields": {
+      "employee_id": "EMP00006",
+      "user": 6,
+      "first_name": "Karan",
+      "last_name": "Clark",
+      "email": "karan.clark6@company.com",
+      "department": 6,
+      "role": "EMPLOYEE",
+      "salary": "116780.46",
+      "joining_date": "2026-06-01",
+      "is_active": true,
+      "created_at": "2023-01-01T09:00:00Z",
+      "updated_at": "2023-01-01T09:00:00Z"
+    }
+  },
+  {
+    "model": "employees.employee",
+    "pk": 7,
+    "fields": {
+      "employee_id": "EMP00007",
+      "user": 7,
+      "first_name": "Saanvi",
+      "last_name": "Jackson",
+      "email": "saanvi.jackson7@company.com",
+      "department": 7,
+      "role": "EMPLOYEE",
+      "salary": "67809.31",
+      "joining_date": "2024-01-31",
+      "is_active": true,
+      "created_at": "2023-01-01T09:00:00Z",
+      "updated_at": "2023-01-01T09:00:00Z"
+    }
+  },
+  {
+    "model": "employees.employee",
+    "pk": 8,
+    "fields": {
+      "employee_id": "EMP00008",
+      "user": 8,
+      "first_name": "Diya",
+      "last_name": "Iyer",
+      "email": "diya.iyer8@company.com",
+      "department": 8,
+      "role": "EMPLOYEE",
+      "salary": "39958.6",
+      "joining_date": "2024-07-25",
+      "is_active": true,
+      "created_at": "2023-01-01T09:00:00Z",
+      "updated_at": "2023-01-01T09:00:00Z"
+    }
+  },
+  {
+    "model": "employees.employee",
+    "pk": 9,
+    "fields": {
+      "employee_id": "EMP00009",
+      "user": 9,
+      "first_name": "James",
+      "last_name": "Gupta",
+      "email": "james.gupta9@company.com",
+      "department": 9,
+      "role": "EMPLOYEE",
+      "salary": "127156.84",
+      "joining_date": "2024-06-09",
+      "is_active": true,
+      "created_at": "2023-01-01T09:00:00Z",
+      "updated_at": "2023-01-01T09:00:00Z"
+    }
+  },
+  {
+    "model": "employees.employee",
+    "pk": 10,
+    "fields": {
+      "employee_id": "EMP00010",
+      "user": 10,
+      "first_name": "Leo",
+      "last_name": "Kapoor",
+      "email": "leo.kapoor10@company.com",
+      "department": 10,
+      "role": "EMPLOYEE",
+      "salary": "113378.62",
+      "joining_date": "2026-03-18",
+      "is_active": true,
+      "created_at": "2023-01-01T09:00:00Z",
+      "updated_at": "2023-01-01T09:00:00Z"
+    }
+  },
+  {
+    "model": "employees.employee",
+    "pk": 11,
+    "fields": {
+      "employee_id": "EMP00011",
+      "user": 11,
+      "first_name": "Lucas",
+      "last_name": "Gupta",
+      "email": "lucas.gupta11@company.com",
+      "department": 1,
+      "role": "EMPLOYEE",
+      "salary": "37219.62",
+      "joining_date": "2024-04-30",
+      "is_active": true,
+      "created_at": "2023-01-01T09:00:00Z",
+      "updated_at": "2023-01-01T09:00:00Z"
+    }
+  },
+  {
+    "model": "employees.employee",
+    "pk": 12,
+    "fields": {
+      "employee_id": "EMP00012",
+      "user": 12,
+      "first_name": "Vikram",
+      "last_name": "Lewis",
+      "email": "vikram.lewis12@company.com",
+      "department": 2,
+      "role": "EMPLOYEE",
+      "salary": "95550.2",
+      "joining_date": "2024-06-04",
+      "is_active": true,
+      "created_at": "2023-01-01T09:00:00Z",
+      "updated_at": "2023-01-01T09:00:00Z"
+    }
+  },
+  {
+    "model": "employees.employee",
+    "pk": 13,
+    "fields": {
+      "employee_id": "EMP00013",
+      "user": 13,
+      "first_name": "Kabir",
+      "last_name": "Verma",
+      "email": "kabir.verma13@company.com",
+      "department": 3,
+      "role": "EMPLOYEE",
+      "salary": "118449.0",
+      "joining_date": "2025-03-05",
+      "is_active": true,
+      "created_at": "2023-01-01T09:00:00Z",
+      "updated_at": "2023-01-01T09:00:00Z"
+    }
+  },
+  {
+    "model": "employees.employee",
+    "pk": 14,
+    "fields": {
+      "employee_id": "EMP00014",
+      "user": 14,
+      "first_name": "Arjun",
+      "last_name": "Walker",
+      "email": "arjun.walker14@company.com",
+      "department": 4,
+      "role": "EMPLOYEE",
+      "salary": "129378.59",
+      "joining_date": "2025-02-23",
+      "is_active": true,
+      "created_at": "2023-01-01T09:00:00Z",
+      "updated_at": "2023-01-01T09:00:00Z"
+    }
+  },
+  {
+    "model": "employees.employee",
+    "pk": 15,
+    "fields": {
+      "employee_id": "EMP00015",
+      "user": 15,
+      "first_name": "James",
+      "last_name": "Kapoor",
+      "email": "james.kapoor15@company.com",
+      "department": 5,
+      "role": "MANAGER",
+      "salary": "102375.08",
+      "joining_date": "2023-11-29",
+      "is_active": true,
+      "created_at": "2023-01-01T09:00:00Z",
+      "updated_at": "2023-01-01T09:00:00Z"
+    }
+  },
+  {
+    "model": "employees.employee",
+    "pk": 16,
+    "fields": {
+      "employee_id": "EMP00016",
+      "user": 16,
+      "first_name": "Divya",
+      "last_name": "Nair",
+      "email": "divya.nair16@company.com",
+      "department": 6,
+      "role": "EMPLOYEE",
+      "salary": "69566.67",
+      "joining_date": "2024-05-17",
+      "is_active": true,
+      "created_at": "2023-01-01T09:00:00Z",
+      "updated_at": "2023-01-01T09:00:00Z"
+    }
+  },
+  {
+    "model": "employees.employee",
+    "pk": 17,
+    "fields": {
+      "employee_id": "EMP00017",
+      "user": 17,
+      "first_name": "Karan",
+      "last_name": "Jackson",
+      "email": "karan.jackson17@company.com",
+      "department": 7,
+      "role": "EMPLOYEE",
+      "salary": "99268.33",
+      "joining_date": "2026-01-19",
+      "is_active": true,
+      "created_at": "2023-01-01T09:00:00Z",
+      "updated_at": "2023-01-01T09:00:00Z"
+    }
+  },
+  {
+    "model": "employees.employee",
+    "pk": 18,
+    "fields": {
+      "employee_id": "EMP00018",
+      "user": 18,
+      "first_name": "Saanvi",
+      "last_name": "Johnson",
+      "email": "saanvi.johnson18@company.com",
+      "department": 8,
+      "role": "EMPLOYEE",
+      "salary": "47118.09",
+      "joining_date": "2025-01-29",
+      "is_active": true,
+      "created_at": "2023-01-01T09:00:00Z",
+      "updated_at": "2023-01-01T09:00:00Z"
+    }
+  },
+  {
+    "model": "employees.employee",
+    "pk": 19,
+    "fields": {
+      "employee_id": "EMP00019",
+      "user": 19,
+      "first_name": "James",
+      "last_name": "Kapoor",
+      "email": "james.kapoor19@company.com",
+      "department": 9,
+      "role": "EMPLOYEE",
+      "salary": "53694.98",
+      "joining_date": "2023-05-01",
+      "is_active": true,
+      "created_at": "2023-01-01T09:00:00Z",
+      "updated_at": "2023-01-01T09:00:00Z"
+    }
+  },
+  {
+    "model": "employees.employee",
+    "pk": 20,
+    "fields": {
+      "employee_id": "EMP00020",
+      "user": 20,
+      "first_name": "Sneha",
+      "last_name": "Lewis",
+      "email": "sneha.lewis20@company.com",
+      "department": 10,
+      "role": "EMPLOYEE",
+      "salary": "54798.62",
+      "joining_date": "2026-02-20",
+      "is_active": true,
+      "created_at": "2023-01-01T09:00:00Z",
+      "updated_at": "2023-01-01T09:00:00Z"
+    }
+  },
+  {
+    "model": "employees.employee",
+    "pk": 21,
+    "fields": {
+      "employee_id": "EMP00021",
+      "user": 21,
+      "first_name": "Aditya",
+      "last_name": "Clark",
+      "email": "aditya.clark21@company.com",
+      "department": 1,
+      "role": "EMPLOYEE",
+      "salary": "74936.28",
+      "joining_date": "2024-09-06",
+      "is_active": true,
+      "created_at": "2023-01-01T09:00:00Z",
+      "updated_at": "2023-01-01T09:00:00Z"
+    }
+  },
+  {
+    "model": "employees.employee",
+    "pk": 22,
+    "fields": {
+      "employee_id": "EMP00022",
+      "user": 22,
+      "first_name": "Kabir",
+      "last_name": "Iyer",
+      "email": "kabir.iyer22@company.com",
+      "department": 2,
+      "role": "EMPLOYEE",
+      "salary": "130535.01",
+      "joining_date": "2023-04-10",
+      "is_active": true,
+      "created_at": "2023-01-01T09:00:00Z",
+      "updated_at": "2023-01-01T09:00:00Z"
+    }
+  },
+  {
+    "model": "employees.employee",
+    "pk": 23,
+    "fields": {
+      "employee_id": "EMP00023",
+      "user": 23,
+      "first_name": "Sneha",
+      "last_name": "Iyer",
+      "email": "sneha.iyer23@company.com",
+      "department": 3,
+      "role": "EMPLOYEE",
+      "salary": "74288.93",
+      "joining_date": "2023-08-27",
+      "is_active": true,
+      "created_at": "2023-01-01T09:00:00Z",
+      "updated_at": "2023-01-01T09:00:00Z"
+    }
+  },
+  {
+    "model": "employees.employee",
+    "pk": 24,
+    "fields": {
+      "employee_id": "EMP00024",
+      "user": 24,
+      "first_name": "Ava",
+      "last_name": "Reddy",
+      "email": "ava.reddy24@company.com",
+      "department": 4,
+      "role": "EMPLOYEE",
+      "salary": "44336.75",
+      "joining_date": "2024-12-19",
+      "is_active": true,
+      "created_at": "2023-01-01T09:00:00Z",
+      "updated_at": "2023-01-01T09:00:00Z"
+    }
+  },
+  {
+    "model": "employees.employee",
+    "pk": 25,
+    "fields": {
+      "employee_id": "EMP00025",
+      "user": 25,
+      "first_name": "Mia",
+      "last_name": "Johnson",
+      "email": "mia.johnson25@company.com",
+      "department": 5,
+      "role": "EMPLOYEE",
+      "salary": "115400.62",
+      "joining_date": "2024-12-23",
+      "is_active": true,
+      "created_at": "2023-01-01T09:00:00Z",
+      "updated_at": "2023-01-01T09:00:00Z"
+    }
+  },
+  {
+    "model": "employees.employee",
+    "pk": 26,
+    "fields": {
+      "employee_id": "EMP00026",
+      "user": 26,
+      "first_name": "Emma",
+      "last_name": "Young",
+      "email": "emma.young26@company.com",
+      "department": 6,
+      "role": "EMPLOYEE",
+      "salary": "70353.58",
+      "joining_date": "2024-03-19",
+      "is_active": true,
+      "created_at": "2023-01-01T09:00:00Z",
+      "updated_at": "2023-01-01T09:00:00Z"
+    }
+  },
+  {
+    "model": "employees.employee",
+    "pk": 27,
+    "fields": {
+      "employee_id": "EMP00027",
+      "user": 27,
+      "first_name": "Ananya",
+      "last_name": "Smith",
+      "email": "ananya.smith27@company.com",
+      "department": 7,
+      "role": "EMPLOYEE",
+      "salary": "38636.4",
+      "joining_date": "2023-09-08",
+      "is_active": true,
+      "created_at": "2023-01-01T09:00:00Z",
+      "updated_at": "2023-01-01T09:00:00Z"
+    }
+  },
+  {
+    "model": "employees.employee",
+    "pk": 28,
+    "fields": {
+      "employee_id": "EMP00028",
+      "user": 28,
+      "first_name": "Ishaan",
+      "last_name": "Walker",
+      "email": "ishaan.walker28@company.com",
+      "department": 8,
+      "role": "EMPLOYEE",
+      "salary": "45882.43",
+      "joining_date": "2025-11-02",
+      "is_active": true,
+      "created_at": "2023-01-01T09:00:00Z",
+      "updated_at": "2023-01-01T09:00:00Z"
+    }
+  },
+  {
+    "model": "employees.employee",
+    "pk": 29,
+    "fields": {
+      "employee_id": "EMP00029",
+      "user": 29,
+      "first_name": "Saanvi",
+      "last_name": "Clark",
+      "email": "saanvi.clark29@company.com",
+      "department": 9,
+      "role": "EMPLOYEE",
+      "salary": "97779.86",
+      "joining_date": "2024-02-01",
+      "is_active": true,
+      "created_at": "2023-01-01T09:00:00Z",
+      "updated_at": "2023-01-01T09:00:00Z"
+    }
+  },
+  {
+    "model": "employees.employee",
+    "pk": 30,
+    "fields": {
+      "employee_id": "EMP00030",
+      "user": 30,
+      "first_name": "James",
+      "last_name": "Bose",
+      "email": "james.bose30@company.com",
+      "department": 10,
+      "role": "EMPLOYEE",
+      "salary": "89906.38",
+      "joining_date": "2023-10-30",
+      "is_active": true,
+      "created_at": "2023-01-01T09:00:00Z",
+      "updated_at": "2023-01-01T09:00:00Z"
+    }
+  },
+  {
+    "model": "employees.employee",
+    "pk": 31,
+    "fields": {
+      "employee_id": "EMP00031",
+      "user": 31,
+      "first_name": "Mia",
+      "last_name": "Walker",
+      "email": "mia.walker31@company.com",
+      "department": 1,
+      "role": "EMPLOYEE",
+      "salary": "107593.16",
+      "joining_date": "2026-05-22",
+      "is_active": true,
+      "created_at": "2023-01-01T09:00:00Z",
+      "updated_at": "2023-01-01T09:00:00Z"
+    }
+  },
+  {
+    "model": "employees.employee",
+    "pk": 32,
+    "fields": {
+      "employee_id": "EMP00032",
+      "user": 32,
+      "first_name": "Reyansh",
+      "last_name": "Thomas",
+      "email": "reyansh.thomas32@company.com",
+      "department": 2,
+      "role": "EMPLOYEE",
+      "salary": "115852.7",
+      "joining_date": "2023-06-11",
+      "is_active": true,
+      "created_at": "2023-01-01T09:00:00Z",
+      "updated_at": "2023-01-01T09:00:00Z"
+    }
+  },
+  {
+    "model": "employees.employee",
+    "pk": 33,
+    "fields": {
+      "employee_id": "EMP00033",
+      "user": 33,
+      "first_name": "Pooja",
+      "last_name": "Gupta",
+      "email": "pooja.gupta33@company.com",
+      "department": 3,
+      "role": "EMPLOYEE",
+      "salary": "78867.53",
+      "joining_date": "2024-10-21",
+      "is_active": true,
+      "created_at": "2023-01-01T09:00:00Z",
+      "updated_at": "2023-01-01T09:00:00Z"
+    }
+  },
+  {
+    "model": "employees.employee",
+    "pk": 34,
+    "fields": {
+      "employee_id": "EMP00034",
+      "user": 34,
+      "first_name": "Ava",
+      "last_name": "Sharma",
+      "email": "ava.sharma34@company.com",
+      "department": 4,
+      "role": "EMPLOYEE",
+      "salary": "141710.91",
+      "joining_date": "2024-12-22",
+      "is_active": true,
+      "created_at": "2023-01-01T09:00:00Z",
+      "updated_at": "2023-01-01T09:00:00Z"
+    }
+  },
+  {
+    "model": "employees.employee",
+    "pk": 35,
+    "fields": {
+      "employee_id": "EMP00035",
+      "user": 35,
+      "first_name": "Myra",
+      "last_name": "Smith",
+      "email": "myra.smith35@company.com",
+      "department": 5,
+      "role": "EMPLOYEE",
+      "salary": "129850.67",
+      "joining_date": "2025-11-09",
+      "is_active": true,
+      "created_at": "2023-01-01T09:00:00Z",
+      "updated_at": "2023-01-01T09:00:00Z"
+    }
+  },
+  {
+    "model": "employees.employee",
+    "pk": 36,
+    "fields": {
+      "employee_id": "EMP00036",
+      "user": 36,
+      "first_name": "Rahul",
+      "last_name": "Lewis",
+      "email": "rahul.lewis36@company.com",
+      "department": 6,
+      "role": "MANAGER",
+      "salary": "99249.51",
+      "joining_date": "2023-08-10",
+      "is_active": true,
+      "created_at": "2023-01-01T09:00:00Z",
+      "updated_at": "2023-01-01T09:00:00Z"
+    }
+  },
+  {
+    "model": "employees.employee",
+    "pk": 37,
+    "fields": {
+      "employee_id": "EMP00037",
+      "user": 37,
+      "first_name": "Diya",
+      "last_name": "Das",
+      "email": "diya.das37@company.com",
+      "department": 7,
+      "role": "EMPLOYEE",
+      "salary": "91107.35",
+      "joining_date": "2025-07-19",
+      "is_active": true,
+      "created_at": "2023-01-01T09:00:00Z",
+      "updated_at": "2023-01-01T09:00:00Z"
+    }
+  },
+  {
+    "model": "employees.employee",
+    "pk": 38,
+    "fields": {
+      "employee_id": "EMP00038",
+      "user": 38,
+      "first_name": "Isabella",
+      "last_name": "King",
+      "email": "isabella.king38@company.com",
+      "department": 8,
+      "role": "EMPLOYEE",
+      "salary": "98076.52",
+      "joining_date": "2026-06-13",
+      "is_active": true,
+      "created_at": "2023-01-01T09:00:00Z",
+      "updated_at": "2023-01-01T09:00:00Z"
+    }
+  },
+  {
+    "model": "employees.employee",
+    "pk": 39,
+    "fields": {
+      "employee_id": "EMP00039",
+      "user": 39,
+      "first_name": "Sophia",
+      "last_name": "Sharma",
+      "email": "sophia.sharma39@company.com",
+      "department": 9,
+      "role": "EMPLOYEE",
+      "salary": "136704.54",
+      "joining_date": "2025-10-28",
+      "is_active": true,
+      "created_at": "2023-01-01T09:00:00Z",
+      "updated_at": "2023-01-01T09:00:00Z"
+    }
+  },
+  {
+    "model": "employees.employee",
+    "pk": 40,
+    "fields": {
+      "employee_id": "EMP00040",
+      "user": 40,
+      "first_name": "Rahul",
+      "last_name": "Singh",
+      "email": "rahul.singh40@company.com",
+      "department": 10,
+      "role": "EMPLOYEE",
+      "salary": "56181.98",
+      "joining_date": "2026-02-16",
+      "is_active": true,
+      "created_at": "2023-01-01T09:00:00Z",
+      "updated_at": "2023-01-01T09:00:00Z"
+    }
+  },
+  {
+    "model": "employees.employee",
+    "pk": 41,
+    "fields": {
+      "employee_id": "EMP00041",
+      "user": 41,
+      "first_name": "Henry",
+      "last_name": "Patel",
+      "email": "henry.patel41@company.com",
+      "department": 1,
+      "role": "EMPLOYEE",
+      "salary": "113633.19",
+      "joining_date": "2025-12-21",
+      "is_active": true,
+      "created_at": "2023-01-01T09:00:00Z",
+      "updated_at": "2023-01-01T09:00:00Z"
+    }
+  },
+  {
+    "model": "employees.employee",
+    "pk": 42,
+    "fields": {
+      "employee_id": "EMP00042",
+      "user": 42,
+      "first_name": "Kabir",
+      "last_name": "Harris",
+      "email": "kabir.harris42@company.com",
+      "department": 2,
+      "role": "EMPLOYEE",
+      "salary": "117602.63",
+      "joining_date": "2023-06-20",
+      "is_active": true,
+      "created_at": "2023-01-01T09:00:00Z",
+      "updated_at": "2023-01-01T09:00:00Z"
+    }
+  },
+  {
+    "model": "employees.employee",
+    "pk": 43,
+    "fields": {
+      "employee_id": "EMP00043",
+      "user": 43,
+      "first_name": "Ananya",
+      "last_name": "Thomas",
+      "email": "ananya.thomas43@company.com",
+      "department": 3,
+      "role": "EMPLOYEE",
+      "salary": "138781.3",
+      "joining_date": "2023-10-15",
+      "is_active": true,
+      "created_at": "2023-01-01T09:00:00Z",
+      "updated_at": "2023-01-01T09:00:00Z"
+    }
+  },
+  {
+    "model": "employees.employee",
+    "pk": 44,
+    "fields": {
+      "employee_id": "EMP00044",
+      "user": 44,
+      "first_name": "Saanvi",
+      "last_name": "Kapoor",
+      "email": "saanvi.kapoor44@company.com",
+      "department": 4,
+      "role": "EMPLOYEE",
+      "salary": "130074.67",
+      "joining_date": "2023-06-30",
+      "is_active": true,
+      "created_at": "2023-01-01T09:00:00Z",
+      "updated_at": "2023-01-01T09:00:00Z"
+    }
+  },
+  {
+    "model": "employees.employee",
+    "pk": 45,
+    "fields": {
+      "employee_id": "EMP00045",
+      "user": 45,
+      "first_name": "Emma",
+      "last_name": "Iyer",
+      "email": "emma.iyer45@company.com",
+      "department": 5,
+      "role": "EMPLOYEE",
+      "salary": "116366.03",
+      "joining_date": "2023-06-06",
+      "is_active": true,
+      "created_at": "2023-01-01T09:00:00Z",
+      "updated_at": "2023-01-01T09:00:00Z"
+    }
+  },
+  {
+    "model": "employees.employee",
+    "pk": 46,
+    "fields": {
+      "employee_id": "EMP00046",
+      "user": 46,
+      "first_name": "Aadhya",
+      "last_name": "Jackson",
+      "email": "aadhya.jackson46@company.com",
+      "department": 6,
+      "role": "EMPLOYEE",
+      "salary": "74682.1",
+      "joining_date": "2024-09-14",
+      "is_active": true,
+      "created_at": "2023-01-01T09:00:00Z",
+      "updated_at": "2023-01-01T09:00:00Z"
+    }
+  },
+  {
+    "model": "employees.employee",
+    "pk": 47,
+    "fields": {
+      "employee_id": "EMP00047",
+      "user": 47,
+      "first_name": "Divya",
+      "last_name": "Joshi",
+      "email": "divya.joshi47@company.com",
+      "department": 7,
+      "role": "EMPLOYEE",
+      "salary": "80823.88",
+      "joining_date": "2023-07-21",
+      "is_active": true,
+      "created_at": "2023-01-01T09:00:00Z",
+      "updated_at": "2023-01-01T09:00:00Z"
+    }
+  },
+  {
+    "model": "employees.employee",
+    "pk": 48,
+    "fields": {
+      "employee_id": "EMP00048",
+      "user": 48,
+      "first_name": "Neha",
+      "last_name": "Singh",
+      "email": "neha.singh48@company.com",
+      "department": 8,
+      "role": "EMPLOYEE",
+      "salary": "67556.01",
+      "joining_date": "2026-02-03",
+      "is_active": true,
+      "created_at": "2023-01-01T09:00:00Z",
+      "updated_at": "2023-01-01T09:00:00Z"
+    }
+  },
+  {
+    "model": "employees.employee",
+    "pk": 49,
+    "fields": {
+      "employee_id": "EMP00049",
+      "user": 49,
+      "first_name": "Amelia",
+      "last_name": "Johnson",
+      "email": "amelia.johnson49@company.com",
+      "department": 9,
+      "role": "EMPLOYEE",
+      "salary": "96847.49",
+      "joining_date": "2025-02-28",
+      "is_active": true,
+      "created_at": "2023-01-01T09:00:00Z",
+      "updated_at": "2023-01-01T09:00:00Z"
+    }
+  },
+  {
+    "model": "employees.employee",
+    "pk": 50,
+    "fields": {
+      "employee_id": "EMP00050",
+      "user": 50,
+      "first_name": "Aarav",
+      "last_name": "Patel",
+      "email": "aarav.patel50@company.com",
+      "department": 10,
+      "role": "EMPLOYEE",
+      "salary": "54786.19",
+      "joining_date": "2026-02-14",
+      "is_active": true,
+      "created_at": "2023-01-01T09:00:00Z",
+      "updated_at": "2023-01-01T09:00:00Z"
+    }
+  },
+  {
+    "model": "employees.employee",
+    "pk": 51,
+    "fields": {
+      "employee_id": "EMP00051",
+      "user": 51,
+      "first_name": "Aditya",
+      "last_name": "Walker",
+      "email": "aditya.walker51@company.com",
+      "department": 1,
+      "role": "EMPLOYEE",
+      "salary": "36290.31",
+      "joining_date": "2024-08-07",
+      "is_active": true,
+      "created_at": "2023-01-01T09:00:00Z",
+      "updated_at": "2023-01-01T09:00:00Z"
+    }
+  },
+  {
+    "model": "employees.employee",
+    "pk": 52,
+    "fields": {
+      "employee_id": "EMP00052",
+      "user": 52,
+      "first_name": "Neha",
+      "last_name": "Kapoor",
+      "email": "neha.kapoor52@company.com",
+      "department": 2,
+      "role": "EMPLOYEE",
+      "salary": "53065.71",
+      "joining_date": "2023-09-24",
+      "is_active": true,
+      "created_at": "2023-01-01T09:00:00Z",
+      "updated_at": "2023-01-01T09:00:00Z"
+    }
+  },
+  {
+    "model": "employees.employee",
+    "pk": 53,
+    "fields": {
+      "employee_id": "EMP00053",
+      "user": 53,
+      "first_name": "Ananya",
+      "last_name": "White",
+      "email": "ananya.white53@company.com",
+      "department": 3,
+      "role": "EMPLOYEE",
+      "salary": "95416.76",
+      "joining_date": "2023-04-02",
+      "is_active": true,
+      "created_at": "2023-01-01T09:00:00Z",
+      "updated_at": "2023-01-01T09:00:00Z"
+    }
+  },
+  {
+    "model": "employees.employee",
+    "pk": 54,
+    "fields": {
+      "employee_id": "EMP00054",
+      "user": 54,
+      "first_name": "Neha",
+      "last_name": "Clark",
+      "email": "neha.clark54@company.com",
+      "department": 4,
+      "role": "EMPLOYEE",
+      "salary": "122477.15",
+      "joining_date": "2023-10-20",
+      "is_active": true,
+      "created_at": "2023-01-01T09:00:00Z",
+      "updated_at": "2023-01-01T09:00:00Z"
+    }
+  },
+  {
+    "model": "employees.employee",
+    "pk": 55,
+    "fields": {
+      "employee_id": "EMP00055",
+      "user": 55,
+      "first_name": "Aadhya",
+      "last_name": "Gupta",
+      "email": "aadhya.gupta55@company.com",
+      "department": 5,
+      "role": "EMPLOYEE",
+      "salary": "105100.98",
+      "joining_date": "2025-11-28",
+      "is_active": true,
+      "created_at": "2023-01-01T09:00:00Z",
+      "updated_at": "2023-01-01T09:00:00Z"
+    }
+  },
+  {
+    "model": "employees.employee",
+    "pk": 56,
+    "fields": {
+      "employee_id": "EMP00056",
+      "user": 56,
+      "first_name": "Anjali",
+      "last_name": "Chatterjee",
+      "email": "anjali.chatterjee56@company.com",
+      "department": 6,
+      "role": "EMPLOYEE",
+      "salary": "82641.89",
+      "joining_date": "2024-02-24",
+      "is_active": true,
+      "created_at": "2023-01-01T09:00:00Z",
+      "updated_at": "2023-01-01T09:00:00Z"
+    }
+  },
+  {
+    "model": "employees.employee",
+    "pk": 57,
+    "fields": {
+      "employee_id": "EMP00057",
+      "user": 57,
+      "first_name": "Ishaan",
+      "last_name": "Thomas",
+      "email": "ishaan.thomas57@company.com",
+      "department": 7,
+      "role": "EMPLOYEE",
+      "salary": "35091.68",
+      "joining_date": "2025-11-25",
+      "is_active": true,
+      "created_at": "2023-01-01T09:00:00Z",
+      "updated_at": "2023-01-01T09:00:00Z"
+    }
+  },
+  {
+    "model": "employees.employee",
+    "pk": 58,
+    "fields": {
+      "employee_id": "EMP00058",
+      "user": 58,
+      "first_name": "Pooja",
+      "last_name": "Clark",
+      "email": "pooja.clark58@company.com",
+      "department": 8,
+      "role": "EMPLOYEE",
+      "salary": "57092.79",
+      "joining_date": "2025-11-03",
+      "is_active": true,
+      "created_at": "2023-01-01T09:00:00Z",
+      "updated_at": "2023-01-01T09:00:00Z"
+    }
+  },
+  {
+    "model": "employees.employee",
+    "pk": 59,
+    "fields": {
+      "employee_id": "EMP00059",
+      "user": 59,
+      "first_name": "Aadhya",
+      "last_name": "Johnson",
+      "email": "aadhya.johnson59@company.com",
+      "department": 9,
+      "role": "EMPLOYEE",
+      "salary": "44401.33",
+      "joining_date": "2023-12-09",
+      "is_active": true,
+      "created_at": "2023-01-01T09:00:00Z",
+      "updated_at": "2023-01-01T09:00:00Z"
+    }
+  },
+  {
+    "model": "employees.employee",
+    "pk": 60,
+    "fields": {
+      "employee_id": "EMP00060",
+      "user": 60,
+      "first_name": "Myra",
+      "last_name": "Kapoor",
+      "email": "myra.kapoor60@company.com",
+      "department": 10,
+      "role": "EMPLOYEE",
+      "salary": "57227.35",
+      "joining_date": "2023-11-10",
+      "is_active": true,
+      "created_at": "2023-01-01T09:00:00Z",
+      "updated_at": "2023-01-01T09:00:00Z"
+    }
+  },
+  {
+    "model": "employees.employee",
+    "pk": 61,
+    "fields": {
+      "employee_id": "EMP00061",
+      "user": 61,
+      "first_name": "Kabir",
+      "last_name": "Joshi",
+      "email": "kabir.joshi61@company.com",
+      "department": 1,
+      "role": "EMPLOYEE",
+      "salary": "39455.32",
+      "joining_date": "2023-05-14",
+      "is_active": true,
+      "created_at": "2023-01-01T09:00:00Z",
+      "updated_at": "2023-01-01T09:00:00Z"
+    }
+  },
+  {
+    "model": "employees.employee",
+    "pk": 62,
+    "fields": {
+      "employee_id": "EMP00062",
+      "user": 62,
+      "first_name": "Lucas",
+      "last_name": "Lewis",
+      "email": "lucas.lewis62@company.com",
+      "department": 2,
+      "role": "EMPLOYEE",
+      "salary": "141372.56",
+      "joining_date": "2026-05-15",
+      "is_active": true,
+      "created_at": "2023-01-01T09:00:00Z",
+      "updated_at": "2023-01-01T09:00:00Z"
+    }
+  },
+  {
+    "model": "employees.employee",
+    "pk": 63,
+    "fields": {
+      "employee_id": "EMP00063",
+      "user": 63,
+      "first_name": "Neha",
+      "last_name": "Nair",
+      "email": "neha.nair63@company.com",
+      "department": 3,
+      "role": "EMPLOYEE",
+      "salary": "84820.01",
+      "joining_date": "2024-03-04",
+      "is_active": true,
+      "created_at": "2023-01-01T09:00:00Z",
+      "updated_at": "2023-01-01T09:00:00Z"
+    }
+  },
+  {
+    "model": "employees.employee",
+    "pk": 64,
+    "fields": {
+      "employee_id": "EMP00064",
+      "user": 64,
+      "first_name": "Kiara",
+      "last_name": "Walker",
+      "email": "kiara.walker64@company.com",
+      "department": 4,
+      "role": "EMPLOYEE",
+      "salary": "133585.82",
+      "joining_date": "2024-03-15",
+      "is_active": true,
+      "created_at": "2023-01-01T09:00:00Z",
+      "updated_at": "2023-01-01T09:00:00Z"
+    }
+  },
+  {
+    "model": "employees.employee",
+    "pk": 65,
+    "fields": {
+      "employee_id": "EMP00065",
+      "user": 65,
+      "first_name": "Saanvi",
+      "last_name": "Bose",
+      "email": "saanvi.bose65@company.com",
+      "department": 5,
+      "role": "EMPLOYEE",
+      "salary": "143281.13",
+      "joining_date": "2026-06-10",
+      "is_active": true,
+      "created_at": "2023-01-01T09:00:00Z",
+      "updated_at": "2023-01-01T09:00:00Z"
+    }
+  },
+  {
+    "model": "employees.employee",
+    "pk": 66,
+    "fields": {
+      "employee_id": "EMP00066",
+      "user": 66,
+      "first_name": "Rohan",
+      "last_name": "King",
+      "email": "rohan.king66@company.com",
+      "department": 6,
+      "role": "EMPLOYEE",
+      "salary": "61374.16",
+      "joining_date": "2023-11-26",
+      "is_active": true,
+      "created_at": "2023-01-01T09:00:00Z",
+      "updated_at": "2023-01-01T09:00:00Z"
+    }
+  },
+  {
+    "model": "employees.employee",
+    "pk": 67,
+    "fields": {
+      "employee_id": "EMP00067",
+      "user": 67,
+      "first_name": "Mia",
+      "last_name": "Thomas",
+      "email": "mia.thomas67@company.com",
+      "department": 7,
+      "role": "EMPLOYEE",
+      "salary": "46111.23",
+      "joining_date": "2023-09-22",
+      "is_active": true,
+      "created_at": "2023-01-01T09:00:00Z",
+      "updated_at": "2023-01-01T09:00:00Z"
+    }
+  },
+  {
+    "model": "employees.employee",
+    "pk": 68,
+    "fields": {
+      "employee_id": "EMP00068",
+      "user": 68,
+      "first_name": "Vikram",
+      "last_name": "Iyer",
+      "email": "vikram.iyer68@company.com",
+      "department": 8,
+      "role": "EMPLOYEE",
+      "salary": "95764.09",
+      "joining_date": "2026-02-15",
+      "is_active": true,
+      "created_at": "2023-01-01T09:00:00Z",
+      "updated_at": "2023-01-01T09:00:00Z"
+    }
+  },
+  {
+    "model": "employees.employee",
+    "pk": 69,
+    "fields": {
+      "employee_id": "EMP00069",
+      "user": 69,
+      "first_name": "Lucas",
+      "last_name": "Verma",
+      "email": "lucas.verma69@company.com",
+      "department": 9,
+      "role": "EMPLOYEE",
+      "salary": "34688.34",
+      "joining_date": "2024-09-10",
+      "is_active": true,
+      "created_at": "2023-01-01T09:00:00Z",
+      "updated_at": "2023-01-01T09:00:00Z"
+    }
+  },
+  {
+    "model": "employees.employee",
+    "pk": 70,
+    "fields": {
+      "employee_id": "EMP00070",
+      "user": 70,
+      "first_name": "Amelia",
+      "last_name": "Malhotra",
+      "email": "amelia.malhotra70@company.com",
+      "department": 10,
+      "role": "EMPLOYEE",
+      "salary": "135568.29",
+      "joining_date": "2023-08-20",
+      "is_active": true,
+      "created_at": "2023-01-01T09:00:00Z",
+      "updated_at": "2023-01-01T09:00:00Z"
+    }
+  },
+  {
+    "model": "employees.employee",
+    "pk": 71,
+    "fields": {
+      "employee_id": "EMP00071",
+      "user": 71,
+      "first_name": "Isabella",
+      "last_name": "Nair",
+      "email": "isabella.nair71@company.com",
+      "department": 1,
+      "role": "EMPLOYEE",
+      "salary": "140411.13",
+      "joining_date": "2026-02-18",
+      "is_active": true,
+      "created_at": "2023-01-01T09:00:00Z",
+      "updated_at": "2023-01-01T09:00:00Z"
+    }
+  },
+  {
+    "model": "employees.employee",
+    "pk": 72,
+    "fields": {
+      "employee_id": "EMP00072",
+      "user": 72,
+      "first_name": "Arjun",
+      "last_name": "Walker",
+      "email": "arjun.walker72@company.com",
+      "department": 2,
+      "role": "EMPLOYEE",
+      "salary": "36017.0",
+      "joining_date": "2025-05-30",
+      "is_active": true,
+      "created_at": "2023-01-01T09:00:00Z",
+      "updated_at": "2023-01-01T09:00:00Z"
+    }
+  },
+  {
+    "model": "employees.employee",
+    "pk": 73,
+    "fields": {
+      "employee_id": "EMP00073",
+      "user": 73,
+      "first_name": "Kabir",
+      "last_name": "Thomas",
+      "email": "kabir.thomas73@company.com",
+      "department": 3,
+      "role": "EMPLOYEE",
+      "salary": "75241.74",
+      "joining_date": "2025-02-18",
+      "is_active": true,
+      "created_at": "2023-01-01T09:00:00Z",
+      "updated_at": "2023-01-01T09:00:00Z"
+    }
+  },
+  {
+    "model": "employees.employee",
+    "pk": 74,
+    "fields": {
+      "employee_id": "EMP00074",
+      "user": 74,
+      "first_name": "Henry",
+      "last_name": "Singh",
+      "email": "henry.singh74@company.com",
+      "department": 4,
+      "role": "EMPLOYEE",
+      "salary": "100467.64",
+      "joining_date": "2026-03-25",
+      "is_active": true,
+      "created_at": "2023-01-01T09:00:00Z",
+      "updated_at": "2023-01-01T09:00:00Z"
+    }
+  },
+  {
+    "model": "employees.employee",
+    "pk": 75,
+    "fields": {
+      "employee_id": "EMP00075",
+      "user": 75,
+      "first_name": "Liam",
+      "last_name": "Thomas",
+      "email": "liam.thomas75@company.com",
+      "department": 5,
+      "role": "EMPLOYEE",
+      "salary": "89165.58",
+      "joining_date": "2023-04-14",
+      "is_active": true,
+      "created_at": "2023-01-01T09:00:00Z",
+      "updated_at": "2023-01-01T09:00:00Z"
+    }
+  },
+  {
+    "model": "employees.employee",
+    "pk": 76,
+    "fields": {
+      "employee_id": "EMP00076",
+      "user": 76,
+      "first_name": "Rohan",
+      "last_name": "Iyer",
+      "email": "rohan.iyer76@company.com",
+      "department": 6,
+      "role": "EMPLOYEE",
+      "salary": "55926.26",
+      "joining_date": "2024-09-09",
+      "is_active": true,
+      "created_at": "2023-01-01T09:00:00Z",
+      "updated_at": "2023-01-01T09:00:00Z"
+    }
+  },
+  {
+    "model": "employees.employee",
+    "pk": 77,
+    "fields": {
+      "employee_id": "EMP00077",
+      "user": 77,
+      "first_name": "Olivia",
+      "last_name": "Reddy",
+      "email": "olivia.reddy77@company.com",
+      "department": 7,
+      "role": "EMPLOYEE",
+      "salary": "81495.27",
+      "joining_date": "2024-10-08",
+      "is_active": true,
+      "created_at": "2023-01-01T09:00:00Z",
+      "updated_at": "2023-01-01T09:00:00Z"
+    }
+  },
+  {
+    "model": "employees.employee",
+    "pk": 78,
+    "fields": {
+      "employee_id": "EMP00078",
+      "user": 78,
+      "first_name": "Kabir",
+      "last_name": "Sharma",
+      "email": "kabir.sharma78@company.com",
+      "department": 8,
+      "role": "EMPLOYEE",
+      "salary": "100675.63",
+      "joining_date": "2023-11-19",
+      "is_active": true,
+      "created_at": "2023-01-01T09:00:00Z",
+      "updated_at": "2023-01-01T09:00:00Z"
+    }
+  },
+  {
+    "model": "employees.employee",
+    "pk": 79,
+    "fields": {
+      "employee_id": "EMP00079",
+      "user": 79,
+      "first_name": "Henry",
+      "last_name": "Gupta",
+      "email": "henry.gupta79@company.com",
+      "department": 9,
+      "role": "EMPLOYEE",
+      "salary": "90903.23",
+      "joining_date": "2026-01-15",
+      "is_active": true,
+      "created_at": "2023-01-01T09:00:00Z",
+      "updated_at": "2023-01-01T09:00:00Z"
+    }
+  },
+  {
+    "model": "employees.employee",
+    "pk": 80,
+    "fields": {
+      "employee_id": "EMP00080",
+      "user": 80,
+      "first_name": "Mason",
+      "last_name": "Kapoor",
+      "email": "mason.kapoor80@company.com",
+      "department": 10,
+      "role": "EMPLOYEE",
+      "salary": "137191.35",
+      "joining_date": "2025-09-16",
+      "is_active": true,
+      "created_at": "2023-01-01T09:00:00Z",
+      "updated_at": "2023-01-01T09:00:00Z"
+    }
+  },
+  {
+    "model": "employees.employee",
+    "pk": 81,
+    "fields": {
+      "employee_id": "EMP00081",
+      "user": 81,
+      "first_name": "Kabir",
+      "last_name": "Young",
+      "email": "kabir.young81@company.com",
+      "department": 1,
+      "role": "EMPLOYEE",
+      "salary": "71234.67",
+      "joining_date": "2025-01-30",
+      "is_active": true,
+      "created_at": "2023-01-01T09:00:00Z",
+      "updated_at": "2023-01-01T09:00:00Z"
+    }
+  },
+  {
+    "model": "employees.employee",
+    "pk": 82,
+    "fields": {
+      "employee_id": "EMP00082",
+      "user": 82,
+      "first_name": "Saanvi",
+      "last_name": "Joshi",
+      "email": "saanvi.joshi82@company.com",
+      "department": 2,
+      "role": "MANAGER",
+      "salary": "110314.17",
+      "joining_date": "2023-05-29",
+      "is_active": true,
+      "created_at": "2023-01-01T09:00:00Z",
+      "updated_at": "2023-01-01T09:00:00Z"
+    }
+  },
+  {
+    "model": "employees.employee",
+    "pk": 83,
+    "fields": {
+      "employee_id": "EMP00083",
+      "user": 83,
+      "first_name": "Zoe",
+      "last_name": "Clark",
+      "email": "zoe.clark83@company.com",
+      "department": 3,
+      "role": "EMPLOYEE",
+      "salary": "28915.3",
+      "joining_date": "2023-06-27",
+      "is_active": true,
+      "created_at": "2023-01-01T09:00:00Z",
+      "updated_at": "2023-01-01T09:00:00Z"
+    }
+  },
+  {
+    "model": "employees.employee",
+    "pk": 84,
+    "fields": {
+      "employee_id": "EMP00084",
+      "user": 84,
+      "first_name": "Mia",
+      "last_name": "Mehta",
+      "email": "mia.mehta84@company.com",
+      "department": 4,
+      "role": "EMPLOYEE",
+      "salary": "137854.81",
+      "joining_date": "2025-11-14",
+      "is_active": true,
+      "created_at": "2023-01-01T09:00:00Z",
+      "updated_at": "2023-01-01T09:00:00Z"
+    }
+  },
+  {
+    "model": "employees.employee",
+    "pk": 85,
+    "fields": {
+      "employee_id": "EMP00085",
+      "user": 85,
+      "first_name": "Ananya",
+      "last_name": "Kapoor",
+      "email": "ananya.kapoor85@company.com",
+      "department": 5,
+      "role": "EMPLOYEE",
+      "salary": "132096.39",
+      "joining_date": "2025-10-21",
+      "is_active": true,
+      "created_at": "2023-01-01T09:00:00Z",
+      "updated_at": "2023-01-01T09:00:00Z"
+    }
+  },
+  {
+    "model": "employees.employee",
+    "pk": 86,
+    "fields": {
+      "employee_id": "EMP00086",
+      "user": 86,
+      "first_name": "Mia",
+      "last_name": "Reddy",
+      "email": "mia.reddy86@company.com",
+      "department": 6,
+      "role": "EMPLOYEE",
+      "salary": "60965.48",
+      "joining_date": "2024-12-04",
+      "is_active": true,
+      "created_at": "2023-01-01T09:00:00Z",
+      "updated_at": "2023-01-01T09:00:00Z"
+    }
+  },
+  {
+    "model": "employees.employee",
+    "pk": 87,
+    "fields": {
+      "employee_id": "EMP00087",
+      "user": 87,
+      "first_name": "Kiara",
+      "last_name": "Jackson",
+      "email": "kiara.jackson87@company.com",
+      "department": 7,
+      "role": "EMPLOYEE",
+      "salary": "51820.89",
+      "joining_date": "2024-07-12",
+      "is_active": true,
+      "created_at": "2023-01-01T09:00:00Z",
+      "updated_at": "2023-01-01T09:00:00Z"
+    }
+  },
+  {
+    "model": "employees.employee",
+    "pk": 88,
+    "fields": {
+      "employee_id": "EMP00088",
+      "user": 88,
+      "first_name": "Rohan",
+      "last_name": "Smith",
+      "email": "rohan.smith88@company.com",
+      "department": 8,
+      "role": "EMPLOYEE",
+      "salary": "57381.19",
+      "joining_date": "2023-09-18",
+      "is_active": true,
+      "created_at": "2023-01-01T09:00:00Z",
+      "updated_at": "2023-01-01T09:00:00Z"
+    }
+  },
+  {
+    "model": "employees.employee",
+    "pk": 89,
+    "fields": {
+      "employee_id": "EMP00089",
+      "user": 89,
+      "first_name": "Ishaan",
+      "last_name": "Patel",
+      "email": "ishaan.patel89@company.com",
+      "department": 9,
+      "role": "EMPLOYEE",
+      "salary": "125033.73",
+      "joining_date": "2024-01-29",
+      "is_active": true,
+      "created_at": "2023-01-01T09:00:00Z",
+      "updated_at": "2023-01-01T09:00:00Z"
+    }
+  },
+  {
+    "model": "employees.employee",
+    "pk": 90,
+    "fields": {
+      "employee_id": "EMP00090",
+      "user": 90,
+      "first_name": "Aditya",
+      "last_name": "Sharma",
+      "email": "aditya.sharma90@company.com",
+      "department": 10,
+      "role": "EMPLOYEE",
+      "salary": "118220.95",
+      "joining_date": "2024-07-31",
+      "is_active": true,
+      "created_at": "2023-01-01T09:00:00Z",
+      "updated_at": "2023-01-01T09:00:00Z"
+    }
+  },
+  {
+    "model": "employees.employee",
+    "pk": 91,
+    "fields": {
+      "employee_id": "EMP00091",
+      "user": 91,
+      "first_name": "Rohan",
+      "last_name": "Nair",
+      "email": "rohan.nair91@company.com",
+      "department": 1,
+      "role": "EMPLOYEE",
+      "salary": "92546.61",
+      "joining_date": "2023-12-23",
+      "is_active": true,
+      "created_at": "2023-01-01T09:00:00Z",
+      "updated_at": "2023-01-01T09:00:00Z"
+    }
+  },
+  {
+    "model": "employees.employee",
+    "pk": 92,
+    "fields": {
+      "employee_id": "EMP00092",
+      "user": 92,
+      "first_name": "Emma",
+      "last_name": "Johnson",
+      "email": "emma.johnson92@company.com",
+      "department": 2,
+      "role": "EMPLOYEE",
+      "salary": "41089.24",
+      "joining_date": "2026-05-26",
+      "is_active": true,
+      "created_at": "2023-01-01T09:00:00Z",
+      "updated_at": "2023-01-01T09:00:00Z"
+    }
+  },
+  {
+    "model": "employees.employee",
+    "pk": 93,
+    "fields": {
+      "employee_id": "EMP00093",
+      "user": 93,
+      "first_name": "Diya",
+      "last_name": "Johnson",
+      "email": "diya.johnson93@company.com",
+      "department": 3,
+      "role": "EMPLOYEE",
+      "salary": "125647.62",
+      "joining_date": "2026-04-02",
+      "is_active": true,
+      "created_at": "2023-01-01T09:00:00Z",
+      "updated_at": "2023-01-01T09:00:00Z"
+    }
+  },
+  {
+    "model": "employees.employee",
+    "pk": 94,
+    "fields": {
+      "employee_id": "EMP00094",
+      "user": 94,
+      "first_name": "Amelia",
+      "last_name": "Johnson",
+      "email": "amelia.johnson94@company.com",
+      "department": 4,
+      "role": "EMPLOYEE",
+      "salary": "78285.05",
+      "joining_date": "2025-08-15",
+      "is_active": true,
+      "created_at": "2023-01-01T09:00:00Z",
+      "updated_at": "2023-01-01T09:00:00Z"
+    }
+  },
+  {
+    "model": "employees.employee",
+    "pk": 95,
+    "fields": {
+      "employee_id": "EMP00095",
+      "user": 95,
+      "first_name": "Aditya",
+      "last_name": "Mehta",
+      "email": "aditya.mehta95@company.com",
+      "department": 5,
+      "role": "MANAGER",
+      "salary": "133180.83",
+      "joining_date": "2024-05-29",
+      "is_active": true,
+      "created_at": "2023-01-01T09:00:00Z",
+      "updated_at": "2023-01-01T09:00:00Z"
+    }
+  },
+  {
+    "model": "employees.employee",
+    "pk": 96,
+    "fields": {
+      "employee_id": "EMP00096",
+      "user": 96,
+      "first_name": "Aditya",
+      "last_name": "Young",
+      "email": "aditya.young96@company.com",
+      "department": 6,
+      "role": "EMPLOYEE",
+      "salary": "52578.95",
+      "joining_date": "2024-06-12",
+      "is_active": true,
+      "created_at": "2023-01-01T09:00:00Z",
+      "updated_at": "2023-01-01T09:00:00Z"
+    }
+  },
+  {
+    "model": "employees.employee",
+    "pk": 97,
+    "fields": {
+      "employee_id": "EMP00097",
+      "user": 97,
+      "first_name": "Neha",
+      "last_name": "Thomas",
+      "email": "neha.thomas97@company.com",
+      "department": 7,
+      "role": "EMPLOYEE",
+      "salary": "69380.4",
+      "joining_date": "2025-11-16",
+      "is_active": true,
+      "created_at": "2023-01-01T09:00:00Z",
+      "updated_at": "2023-01-01T09:00:00Z"
+    }
+  },
+  {
+    "model": "employees.employee",
+    "pk": 98,
+    "fields": {
+      "employee_id": "EMP00098",
+      "user": 98,
+      "first_name": "Mia",
+      "last_name": "Young",
+      "email": "mia.young98@company.com",
+      "department": 8,
+      "role": "EMPLOYEE",
+      "salary": "141938.93",
+      "joining_date": "2024-03-04",
+      "is_active": true,
+      "created_at": "2023-01-01T09:00:00Z",
+      "updated_at": "2023-01-01T09:00:00Z"
+    }
+  },
+  {
+    "model": "employees.employee",
+    "pk": 99,
+    "fields": {
+      "employee_id": "EMP00099",
+      "user": 99,
+      "first_name": "Diya",
+      "last_name": "King",
+      "email": "diya.king99@company.com",
+      "department": 9,
+      "role": "EMPLOYEE",
+      "salary": "129158.87",
+      "joining_date": "2025-02-15",
+      "is_active": true,
+      "created_at": "2023-01-01T09:00:00Z",
+      "updated_at": "2023-01-01T09:00:00Z"
+    }
+  },
+  {
+    "model": "employees.employee",
+    "pk": 100,
+    "fields": {
+      "employee_id": "EMP00100",
+      "user": 100,
+      "first_name": "Myra",
+      "last_name": "Young",
+      "email": "myra.young100@company.com",
+      "department": 10,
+      "role": "EMPLOYEE",
+      "salary": "30900.0",
+      "joining_date": "2024-02-21",
+      "is_active": true,
+      "created_at": "2023-01-01T09:00:00Z",
+      "updated_at": "2023-01-01T09:00:00Z"
+    }
+  }
+]
